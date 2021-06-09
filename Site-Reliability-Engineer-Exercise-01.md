@@ -1,4 +1,4 @@
-## Are you a Site Reliability Engineer? Do you like practical challenges## ? If you complete this exercise we'd love to interview you!
+## Are you a Site Reliability Engineer? Do you like practical challenges? If you complete this exercise we'd love to interview you!
 
 Hi there. 
 
