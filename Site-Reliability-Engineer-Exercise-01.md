@@ -2,7 +2,7 @@
 
 Hi there. 
 
-We are Catapult a UK based software engineering consultancy that has clients in various sectors including the [UK Government](https://www.gov.uk). When developing services for GOV.UK we must follow their standards and styles and can learn more about these in their [service manual](https://www.gov.uk/service-manual). When building services we use two main technologies on the governments approved list namely [ExpressJS](https://expressjs.com) and [Spring Boot](https://spring.io/projects/spring-boot).
+We are Catapult a UK based software engineering consultancy that has clients in various sectors including the [UK Government](https://www.gov.uk). When developing services for GOV.UK we must follow their standards and styles and you can learn more about these in their [service manual](https://www.gov.uk/service-manual). When building services we use two main technologies on the governments approved list namely [ExpressJS](https://expressjs.com) and [Spring Boot](https://spring.io/projects/spring-boot).
 
 At Catapult we like to assess candidates by giving them a practical scenario similar to what some real work might look like. We prefer this over exams and we don't believe in asking complex hypothetical questions that only google knows the answer to :-).
 
